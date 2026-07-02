@@ -1,0 +1,95 @@
+.about {
+  background: #0D0D0D;
+  padding: 100px 6%;
+}
+
+.hero-name {
+  font-size: 3rem;
+  font-weight: 600;
+  color: #FFFFFF;
+  line-height: 1.1;
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+/* About Container */
+
+.about-container {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  align-items: stretch;
+}
+
+/* Cards */
+
+.about-card {
+  flex: 1;
+  background: #1A1A1A;
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  border-radius: 24px;
+  padding: 35px;
+  transition: all 0.4s ease;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+.about-card:hover {
+  transform: translateY(-12px);
+  border-color: #D4AF37;
+  box-shadow: 0 20px 40px rgba(212, 175, 55, 0.25);
+}
+
+.about-card h3 {
+  color: #D4AF37;
+  font-size: 1.7rem;
+  margin-bottom: 20px;
+}
+
+.about-card p {
+  color: #FFFFFF;
+  line-height: 1.9;
+  opacity: 0.9;
+  margin-bottom: 15px;
+}
+
+.about-card span {
+  color: #F4E4BC;
+  font-weight: 600;
+}
+
+/* AOS Animation Support */
+
+[data-aos="fade-right"] {
+  transition-duration: 1200ms !important;
+}
+
+[data-aos="fade-left"] {
+  transition-duration: 1200ms !important;
+}
+
+/* Extra Luxury Hover Glow */
+
+.about-card:hover h3 {
+  text-shadow: 0 0 15px rgba(212, 175, 55, 0.6);
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .about {
+    padding: 80px 5%;
+  }
+
+  .hero-name {
+    font-size: 2.3rem;
+    margin-bottom: 40px;
+  }
+
+  .about-container {
+    flex-direction: column;
+  }
+
+  .about-card {
+    padding: 25px;
+  }
+}

@@ -1,0 +1,189 @@
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 8%;
+  background: #0D0D0D;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Content Above Particles */
+
+.hero-left,
+.hero-right {
+  position: relative;
+  z-index: 2;
+}
+
+/* Left Side */
+
+.hero-left {
+  flex: 1.2;
+  max-width: 700px;
+}
+
+.hero-name {
+  font-size: 3rem;
+  font-weight: 600;
+  color: #fff;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.hero-role {
+  color: #D4AF37;
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+.hero-left p {
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.8;
+  font-size: 1.05rem;
+  max-width: 650px;
+  margin-bottom: 35px;
+}
+
+/* Buttons */
+
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.hero-buttons button {
+  padding: 15px 32px;
+  border-radius: 12px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+.hero-buttons button:first-child {
+  background: #D4AF37;
+  color: #0D0D0D;
+}
+
+.hero-buttons button:first-child:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(212, 175, 55, 0.4);
+}
+
+.resume-btn {
+  background: transparent !important;
+  border: 2px solid #D4AF37 !important;
+  color: #D4AF37 !important;
+}
+
+.resume-btn:hover {
+  background: #D4AF37 !important;
+  color: #0D0D0D !important;
+}
+
+/* Image Section */
+
+.hero-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Rotating Ring */
+
+.hero-right::before {
+  content: "";
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  border: 2px solid rgba(212, 175, 55, 0.25);
+  border-radius: 50%;
+  animation: rotateRing 15s linear infinite;
+}
+
+/* Profile Image */
+
+.hero-right img {
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+  border: 3px solid #D4AF37;
+
+  box-shadow:
+    0 0 25px rgba(212, 175, 55, 0.5),
+    0 0 60px rgba(212, 175, 55, 0.25);
+
+  animation: floatImage 4s ease-in-out infinite;
+}
+
+/* Floating Effect */
+
+@keyframes floatImage {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-15px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+/* Rotating Ring */
+
+@keyframes rotateRing {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 40px;
+    padding-top: 120px;
+  }
+
+  /* .hero-name {
+  font-size: 3.2rem;
+  color: #FFFFFF;
+  font-weight: 1100;
+  margin-bottom: 10px;
+  line-height: 1.1;
+} */
+  .hero-role {
+    font-size: 1.3rem;
+  }
+
+  .hero-right img {
+    width: 220px;
+    height: 220px;
+  }
+
+  .hero-right::before {
+    width: 260px;
+    height: 260px;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
